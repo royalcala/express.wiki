@@ -24,5 +24,7 @@ remoteDatabase.get(this.state.docID, { open_revs: 'all' })
 `
 
 ## ¿Cómo ver todos los elementos de papelera?
+
+
 ## ¿Cómo y cuando se elimina un documento permanente?
 ## ¿Cómo se elimina definitivamente sin ir a papelera?
