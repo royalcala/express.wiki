@@ -1,10 +1,12 @@
 # Revisiones
 ## ¿Cómo veo los datos de revisiones pasadas?
 
-Para ver los datos de una revisión 
+> Para ver los datos de una revisión espicifica
+
+http://127.0.0.1:3005/not_a_todo_list/3?rev=8-e1af65d3aa77fb3c7b7a91225faa3d8f
 
 `
-remoteDatabase.get(this.state.docID, { rev: '2-55a667e1419ee7d43c06430f97f86185' })
+remoteDatabase.get(this.state.docID, { rev: '8-e1af65d3aa77fb3c7b7a91225faa3d8f' })
     .then(function (data) {
         console.log(data)
     });
