@@ -27,5 +27,11 @@ remoteDatabase.compact().then(function (info) {
 `
 
 ## ¿Cómo recupero cierta revisión?
+
+Con el uso de [Cómo veo los datos de revisiones pasadas](https://github.com/royalcala/express/wiki/Revisiones/_edit#c%C3%B3mo-veo-los-datos-de-revisiones-pasadas)
+y con la data recibida 
+
+`remoteDatabase.put(data)`
+
 ## ¿Cómo decidir cuantas revisiones puedo guardar?
 ## ¿Se puede decidir por documento número de revisiones a guardar / por base de datos / por instancia?
