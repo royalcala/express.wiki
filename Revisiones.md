@@ -13,6 +13,19 @@ remoteDatabase.get(this.state.docID, { rev: '8-e1af65d3aa77fb3c7b7a91225faa3d8f'
 `
 
 ## ¿Cómo elimino todas las revisiones?
+
+> Las revisiones aparecen en estado missing cuando son borradas, esto sucede cuando son compactadas
+
+http://127.0.0.1:3005/not_a_todo_list/_compact
+
+`
+remoteDatabase.compact().then(function (info) {
+                        console.log(info)
+                    }).catch(function (err) {
+                        console.log(err)
+                    });
+`
+
 ## ¿Cómo recupero cierta revisión?
 ## ¿Cómo decidir cuantas revisiones puedo guardar?
 ## ¿Se puede decidir por documento número de revisiones a guardar / por base de datos / por instancia?
