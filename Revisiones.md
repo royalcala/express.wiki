@@ -39,6 +39,8 @@ Usando PouchDB desde el cliente en options revs_limit: Int, limita a la cantidad
 
 const db = new PouchDB('not_a_todo_list',  { revs_limit: 1 });
 
+/{db}/_revs_limit no está disponible en pouchdb_express
+
 Si los cambios de versión se hacen directamente en el servidor al tener limite de 1000 se crearan hasta esa cantidad
 
 ## ¿Se puede decidir por documento número de revisiones a guardar / por base de datos / por instancia?
