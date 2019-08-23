@@ -45,4 +45,17 @@ Ejemplo:
                     })`
 
 ## ¿Cómo y cuando se elimina un documento permanente?
+
+> Los elementos eliminados agregan una etiqueta _deleted = true, CouchDB de esta manera permite recuperar los elementos
+
+> Un documento si tiene X cantidad de revisiones por default aparecen available, al compactar el documento lo que se hace es cambiar todos estas revisiones a missing, por lo tanto al querer ver esa revisión del documento ya no es accesible
+
+`
+remoteDatabase.compact().then(function (info) {
+                        console.log(info)
+                    }).catch(function (err) {
+                        console.log(err)
+                    });
+`
+
 ## ¿Cómo se elimina definitivamente sin ir a papelera?
