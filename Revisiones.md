@@ -34,4 +34,13 @@ y con la data recibida
 `remoteDatabase.put(data)`
 
 ## ¿Cómo decidir cuantas revisiones puedo guardar?
+
+Usando PouchDB desde el cliente en options revs_limit: Int, limita a la cantidad, desde el servidor la cantidad son 1000 al hacerse sync sólo se considera el cambio del que hace la replica 
+
+const db = new PouchDB('not_a_todo_list',  { revs_limit: 1 });
+
+Si los cambios de versión se hacen directamente en el servidor al tener limite de 1000 se crearan hasta esa cantidad
+
 ## ¿Se puede decidir por documento número de revisiones a guardar / por base de datos / por instancia?
+
+Se aplica a la base de datos.
