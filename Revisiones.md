@@ -1,5 +1,17 @@
 # Revisiones
-## ¿Cómo veo los datos de revisiones pasadas?
+
+## ¿Cómo veo la data de las revisiones de un documento?
+
+http://127.0.0.1:3005/not_a_todo_list/2?revs_info=true
+
+> Devuelve el documento con su revisión actual y una lista de las revisiones
+
+`{"name":"2","completed":false,"_id":"2","_rev":"3-df97580f99238985e7e8e7637aa5ecba","_revs_info":[{"rev":"3-df97580f99238985e7e8e7637aa5ecba","status":"available"},{"rev":"2-a43ac5aac1e07149b3cc3c04beb168ff","status":"available"},{"rev":"1-335f36eb30bf660beb2410dd4e42a8bb","status":"available"}]}
+`
+
+> Recorrer el arreglo para obtener cada documento, considerar que status missing no devolverá ningún documento
+
+## ¿Cómo veo los datos de revisión en especifico?
 
 > Para ver los datos de una revisión espicifica
 
