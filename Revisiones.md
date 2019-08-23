@@ -9,7 +9,11 @@ http://127.0.0.1:3005/not_a_todo_list/2?revs_info=true
 `{"name":"2","completed":false,"_id":"2","_rev":"3-df97580f99238985e7e8e7637aa5ecba","_revs_info":[{"rev":"3-df97580f99238985e7e8e7637aa5ecba","status":"available"},{"rev":"2-a43ac5aac1e07149b3cc3c04beb168ff","status":"available"},{"rev":"1-335f36eb30bf660beb2410dd4e42a8bb","status":"available"}]}
 `
 
-> Recorrer el arreglo para obtener cada documento, considerar que status missing no devolverá ningún documento
+> Recorrer el resultado para obtener cada documento, considerar que status missing no devolverá ningún documento
+
+http://127.0.0.1:3005/not_a_todo_list/2?rev=2-a43ac5aac1e07149b3cc3c04beb168ff
+
+`{"name":"2","completed":false,"_id":"2","_rev":"2-a43ac5aac1e07149b3cc3c04beb168ff","_deleted":true}`
 
 ## ¿Cómo veo los datos de revisión en especifico?
 
